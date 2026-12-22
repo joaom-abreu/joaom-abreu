@@ -1,7 +1,5 @@
 # João Abreu
 
-Software Engineering Student at PUC Minas, interested in backend development
-
 <p align="left">
     <a href="https://joaomario.dev" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/-PORTFOLIO-8A2BE2?style=for-the-badge"/></a>
     <a href="https://www.linkedin.com/in/joao-mario-abreu/" target="_blank"><img alt="Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
